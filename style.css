@@ -1698,3 +1698,16 @@ body {
         gap: 12px;
     }
 }
+.contact-email {
+    display: inline-block;
+    margin-top: 22px;
+    color: #55DDE0;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-email:hover {
+    color: #D9FF55;
+}
